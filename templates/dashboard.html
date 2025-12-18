@@ -1,0 +1,51 @@
+{# 1. Wariskan struktur utama dari base.html #}
+{% extends "layouts/base.html" %}
+
+{# 2. Judul Tab Browser #}
+{% block title %}Dashboard | Template Master{% endblock %}
+
+{# 3. CSS Khusus (Biarkan kosong untuk template) #}
+{% block styles %}{% endblock %}
+
+{# 4. Konten Utama #}
+{% block content %}
+<div class="page-content">
+    <div class="container-fluid">
+
+        <div class="row">
+            <div class="col-12">
+                <div class="page-title-box d-flex align-items-center justify-content-between">
+                    <h4 class="mb-0">Dashboard</h4>
+
+                    <div class="page-title-right">
+                        <ol class="breadcrumb m-0">
+                            <li class="breadcrumb-item"><a href="javascript: void(0);">App</a></li>
+                            <li class="breadcrumb-item active">Dashboard</li>
+                        </ol>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-body">
+                        <h4 class="card-title">Selamat Datang, {{ user if user else 'Admin' }}!</h4>
+                        <p class="card-text">
+                            Ini adalah halaman dashboard kosong yang siap digunakan.
+                            Silakan ganti kartu ini dengan grafik, tabel, atau widget statistik sesuai kebutuhan proyek barumu.
+                        </p>
+                        
+                        <div class="alert alert-info" role="alert">
+                            <strong>Info Template:</strong> File ini berada di <code>templates/dashboard.html</code>.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div> </div> {% endblock %}
+
+{# 5. Script Khusus Halaman Ini (Chart.js, Datatables, dll simpan di sini) #}
+{% block scripts %}
+    {% endblock %}

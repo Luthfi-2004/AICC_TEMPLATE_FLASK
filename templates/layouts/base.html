@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+    {% include 'components/head.html' %}
+    <title>{% block title %}SandLab{% endblock %}</title>
+    {% block styles %}{% endblock %}
+</head>
+
+<body data-sidebar="dark">
+
+    <div id="layout-wrapper">
+        
+        {% include 'components/topbar.html' %}
+
+        {% include 'components/sidebar.html' %}
+
+        <div class="main-content">
+            {% block content %}{% endblock %}
+            
+            {% include 'components/footer.html' %}
+        </div>
+        
+        {% include 'components/rightbar.html' %}
+
+        <div class="rightbar-overlay"></div>
+
+    </div>
+    {% include 'components/scripts.html' %}
+    
+    {% block scripts %}{% endblock %}
+
+</body>
+</html>

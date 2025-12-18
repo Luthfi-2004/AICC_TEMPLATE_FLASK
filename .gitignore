@@ -1,0 +1,17 @@
+# 1. Tolak File Rahasia (WAJIB)
+.env
+.DS_Store
+
+# 2. Tolak Sampah Python (Bytecode)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 3. Tolak Virtual Environment (Karena user lain akan buat sendiri)
+venv/
+env/
+.venv/
+
+# 4. Tolak Database Lokal (Kecuali kau mau share DB kosong)
+*.sql
+*.sqlite3
